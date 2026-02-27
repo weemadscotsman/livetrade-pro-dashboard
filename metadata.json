@@ -1,0 +1,5 @@
+{
+  "name": "LiveTrade Pro Dashboard",
+  "description": "Real-time cryptocurrency trading dashboard connecting directly to Binance WebSockets for live price, order book, and trade data. Features live paper trading with realistic slippage and fee calculations.",
+  "requestFramePermissions": []
+}
